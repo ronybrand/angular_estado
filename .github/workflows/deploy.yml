@@ -52,7 +52,7 @@ jobs:
 
       - run: npm run build
 
-      - uses: aws-actions/configure-aws-credentials@a586352dc3cbf66a0fd58ddeec4a98adbcfbc440 # v6
+      - uses: aws-actions/configure-aws-credentials@d862ab49705287480520a58d4b84bba8051c1a21 # v6
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: sa-east-1
